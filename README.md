@@ -1,3 +1,11 @@
+# ZSDynamics V3.0 (archived)
+
+An early version of my portfolio, kept for its source code. The published site now shows an archive notice, and out-of-date résumés, contact details and work history were removed.
+
+My current portfolio and résumé are at [zacharysturman.com](https://zacharysturman.com).
+
+## Original template notes
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

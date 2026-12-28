@@ -3,7 +3,7 @@ import SidebarLink from "./SidebarLink"
 import SidebarReumeLink from "./SidebarResumeLink"
 import SidebarPaintbucket from "./SidebarPaintbucket"
 import PaletteContainer from "./PaletteContainer"
-import resumePDF from "../../assets/documents/ZacharySturmanResume.pdf";
+const resumePDF = "https://zacharysturman.com/resume";
 import "./Sidebar.scss"
 
 const Sidebar = () => {
@@ -30,10 +30,9 @@ const Sidebar = () => {
 
           <ul className="icons external-links">
             <SidebarLink label="GitHub" to="https://github.com/ZSturman" />
-            <SidebarLink label="LinkedIn" to="https://linkedin.com/in/zachary-sturman" />
+            <SidebarLink label="LinkedIn" to="https://linkedin.com/in/zacharysturman" />
             <SidebarLink label="TwitterX" to="https://twitter.com" />
-            <SidebarLink label="Email" to="mailto:contact@zsdynamics.com" />
-            <SidebarLink label="Phone" to="tel:+1-555-0123" />
+            <SidebarLink label="Email" to="mailto:zasturman@gmail.com" />
           </ul>
 
           <ul className="icons recreational-links">

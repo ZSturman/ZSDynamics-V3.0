@@ -45,9 +45,8 @@ const AboutSnippet = () => {
         <div className="skills-and-tools education">
           <h4>Certifications and Education</h4>
           <ul>
-            <li>AWS Certified Cloud Practitioner</li>
-            <li>Certified Google Data Analyst</li>
-            <li>Bachelors of Science in Film</li>
+            <li>Google Data Analytics Certificate</li>
+            <li>Bachelor of Science in Film</li>
           </ul>
         </div>
 
